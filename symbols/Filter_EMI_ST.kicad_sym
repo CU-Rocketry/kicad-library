@@ -79,7 +79,7 @@
 		)
 		(symbol "EMIF06-MSD02N16_0_1"
 			(pin power_out line
-				(at 12.7 -27.94 180)
+				(at -12.7 -5.08 0)
 				(length 2.54)
 				(name "RDAT3_GND"
 					(effects
@@ -97,7 +97,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -17.78 0)
+				(at -12.7 -7.62 0)
 				(length 2.54)
 				(name "DAT2_IN"
 					(effects
@@ -115,7 +115,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -20.32 0)
+				(at -12.7 -10.16 0)
 				(length 2.54)
 				(name "DAT3_IN"
 					(effects
@@ -133,7 +133,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -7.62 0)
+				(at -12.7 -12.7 0)
 				(length 2.54)
 				(name "CMD_IN"
 					(effects
@@ -151,7 +151,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -5.08 0)
+				(at -12.7 -15.24 0)
 				(length 2.54)
 				(name "CLK_IN"
 					(effects
@@ -169,7 +169,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -12.7 0)
+				(at -12.7 -17.78 0)
 				(length 2.54)
 				(name "DAT0_IN"
 					(effects
@@ -187,7 +187,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -15.24 0)
+				(at -12.7 -20.32 0)
 				(length 2.54)
 				(name "DAT1_IN"
 					(effects
@@ -241,7 +241,7 @@
 				)
 			)
 			(pin output line
-				(at 12.7 -12.7 180)
+				(at 12.7 -15.24 180)
 				(length 2.54)
 				(name "CLK_EX"
 					(effects
@@ -259,7 +259,7 @@
 				)
 			)
 			(pin output line
-				(at 12.7 -7.62 180)
+				(at 12.7 -12.7 180)
 				(length 2.54)
 				(name "CMD_EX"
 					(effects
@@ -277,7 +277,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -5.08 180)
+				(at 12.7 -10.16 180)
 				(length 2.54)
 				(name "DAT3_EX"
 					(effects
@@ -295,7 +295,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -2.54 180)
+				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "DAT2_EX"
 					(effects
@@ -313,7 +313,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -10.16 180)
+				(at 12.7 -5.08 180)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -331,7 +331,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 12.7 -25.4 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
 				(name "RDATA_VCC"
 					(effects
@@ -349,7 +349,7 @@
 				)
 			)
 			(pin power_out line
-				(at -12.7 -27.94 0)
+				(at 0 -25.4 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -370,7 +370,7 @@
 		(symbol "EMIF06-MSD02N16_1_1"
 			(rectangle
 				(start -10.16 0)
-				(end 10.16 -30.48)
+				(end 10.16 -22.86)
 				(stroke
 					(width 0)
 					(type solid)
