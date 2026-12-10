@@ -120,7 +120,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -139,7 +139,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -158,7 +158,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -231,7 +231,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -250,7 +250,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -323,7 +323,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -342,7 +342,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -415,7 +415,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
